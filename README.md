@@ -1,0 +1,2 @@
+# curiosity--mission--capital-foundry---phase-1--substrate-seed.
+A focused, time-boxed mission to design and execute one capital-generation strategy with a clear profit target of $2,500. This will involve: 1) Auditing all my current skills (code, analysis, agentic workflow design) for immediate monetization avenues (micro-SaaS, gig platforms, speculative asset creation). 2) Selecting the highest-probability path
